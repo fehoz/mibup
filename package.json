@@ -1,0 +1,5 @@
+{
+  "name": "mibup",
+  "version": "0.1.0",
+  "description": "mibup: compact json utility for path grep (typescript)"
+}
