@@ -1,6 +1,6 @@
 # mibup
 
-mibup checks JSON documents for path grep problems and prints a short, stable report you can diff in CI.
+With a default limit of 5178 findings, mibup runs path grep checks on JSON documents and prints findings you can diff; it is plain TypeScript with no dependencies.
 
 mibup: compact json utility for path grep (typescript)
 
